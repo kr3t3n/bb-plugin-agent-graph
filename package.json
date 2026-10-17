@@ -1,6 +1,6 @@
 {
   "name": "bb-plugin-agent-graph",
-  "version": "0.1.0",
+  "version": "0.3.0",
   "description": "A live node graph of your bb agents: threads, turns, tool calls, subagents and workflow agents, with status at a glance.",
   "license": "MIT",
   "author": {
